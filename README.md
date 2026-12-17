@@ -1,57 +1,49 @@
 
-<!-- ================= HERO SECTION ================= -->
+<!-- ============================================== -->
+<!--       BRINDHA D - PREMIUM GITHUB PROFILE      -->
+<!--             BLACK + GOLD 3D THEME             -->
+<!-- ============================================== -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD700,50:B8860B,100:111111&height=220&section=header&text=BRINDHA%20D.&fontSize=65&fontColor=FFFFFF&fontAlignY=38&desc=FULL%20STACK%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descSize=16&descAlignY=60&animation=fadeIn"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=23&duration=3000&pause=1000&color=FFD700&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Building+Modern+Web+Applications;Exploring+Artificial+Intelligence;Turning+Ideas+Into+Reality" />
+<img src="./assets/gold-banner.png" width="100%" alt="Brindha D Gold 3D Developer Banner"/>
 
 <br/>
 
-<a href="https://github.com/brindha43">
-<img src="https://img.shields.io/badge/GitHub-Brindha43-FFD700?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=600&size=22&duration=2500&pause=800&color=FFD700&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Brindha+D.;Full+Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Ideas+Into+Reality" />
 
-<a href="https://www.linkedin.com/in/brindha-d-1289b13b4">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-FFD700?style=for-the-badge&logo=linkedin&logoColor=black"/>
-</a>
+<br/><br/>
 
-<a href="mailto:brindhabtech522@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-FFD700?style=for-the-badge&logo=gmail&logoColor=black"/>
-</a>
+<img src="https://img.shields.io/badge/FULL%20STACK-DEVELOPER-FFD700?style=for-the-badge&labelColor=111111"/>
+<img src="https://img.shields.io/badge/AI-ENTHUSIAST-FFD700?style=for-the-badge&labelColor=111111"/>
+<img src="https://img.shields.io/badge/ALWAYS-LEARNING-FFD700?style=for-the-badge&labelColor=111111"/>
 
 </div>
 
 ---
-
-<!-- ================= ABOUT ME ================= -->
 
 <h2 align="center">✦ ABOUT ME ✦</h2>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=code,react,python&theme=dark" />
+### 👩‍💻 Hello, I'm Brindha D.
+
+**B.Tech Information Technology Student**
+
+Passionate about Full Stack Development, Artificial Intelligence and building real-world applications.
 
 </div>
 
-<p align="center">
-  🎓 B.Tech Information Technology Student
-  <br/>
-  💻 Aspiring Full Stack Developer
-  <br/>
-  🤖 Interested in Artificial Intelligence & Machine Learning
-  <br/>
-  🚀 Passionate about building real-world applications
-  <br/>
-  🌱 Continuously learning and improving my skills
-</p>
+- 🎓 Information Technology Student.
+- 💻 Interested in Full Stack Development.
+- 🤖 Exploring AI and Machine Learning.
+- 🚀 Building practical web applications.
+- 🌱 Continuously learning new technologies.
+- 🎯 Aspiring Software Developer.
 
 ---
 
-<!-- ================= TECH STACK ================= -->
-
-<h2 align="center">⚡ TECHNOLOGIES & TOOLS</h2>
+<h2 align="center">⚡ TECH STACK</h2>
 
 <h3 align="center">Frontend Development</h3>
 
@@ -62,7 +54,7 @@
 <h3 align="center">Backend & Database</h3>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=nodejs,mongodb,mysql&theme=dark"/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql&theme=dark"/>
 </p>
 
 <h3 align="center">Programming & Tools</h3>
@@ -73,30 +65,37 @@
 
 ---
 
-<!-- ================= PROJECTS ================= -->
-
 <h2 align="center">🚀 FEATURED PROJECTS</h2>
 
-<table align="center">
+<table>
 <tr>
 <td width="50%" align="center">
 
-### 💰 Expense Tracker
+### 💰 EXPENSE TRACKER
+
+<img src="https://img.shields.io/badge/FULL%20STACK-FFD700?style=for-the-badge&labelColor=111111"/>
 
 A web application to manage and track daily expenses.
 
+<br/><br/>
+
 <a href="https://expense-tracker-brindha43.vercel.app/">
-<img src="https://img.shields.io/badge/LIVE%20DEMO-GOLD?style=for-the-badge&logo=vercel&logoColor=black&color=FFD700"/>
+<img src="https://img.shields.io/badge/LIVE%20DEMO-FFD700?style=for-the-badge&labelColor=111111"/>
 </a>
 
 </td>
+
 <td width="50%" align="center">
 
-### 🤖 AI Career Assistant
+### 🤖 AI CAREER ASSISTANT
 
-An AI-powered career recommendation and skill gap analysis system.
+<img src="https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-FFD700?style=for-the-badge&labelColor=111111"/>
 
-<img src="https://img.shields.io/badge/AI%20PROJECT-IN%20DEVELOPMENT-FFD700?style=for-the-badge&logo=googlecloud&logoColor=black"/>
+AI-Based Career Recommendation and Skill Gap Analysis System.
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/STATUS-IN%20DEVELOPMENT-FFD700?style=for-the-badge&labelColor=111111"/>
 
 </td>
 </tr>
@@ -104,9 +103,7 @@ An AI-powered career recommendation and skill gap analysis system.
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
-
-<h2 align="center">📊 GITHUB ANALYTICS</h2>
+<h2 align="center">📊 GITHUB STATISTICS</h2>
 
 <div align="center">
 
@@ -128,46 +125,46 @@ An AI-powered career recommendation and skill gap analysis system.
 
 ---
 
-<!-- ================= ACTIVITY GRAPH ================= -->
-
-<h2 align="center">📈 CONTRIBUTION GRAPH</h2>
+<h2 align="center">📈 CONTRIBUTION ACTIVITY</h2>
 
 <div align="center">
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=brindha43&bg_color=0D0D0D&color=FFD700&line=FFD700&point=FFFFFF&area=true&hide_border=true"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=brindha43&bg_color=0D0D0D&color=FFD700&line=FFD700&point=FFFFFF&area=true&hide_border=true"/>
 
 </div>
 
 ---
-
-<!-- ================= CONNECT ================= -->
 
 <h2 align="center">🌐 CONNECT WITH ME</h2>
 
 <div align="center">
 
 <a href="https://github.com/brindha43">
-<img src="https://img.shields.io/badge/GitHub-FFD700?style=for-the-badge&logo=github&logoColor=black"/>
+<img src="https://img.shields.io/badge/GITHUB-FFD700?style=for-the-badge&logo=github&logoColor=black&labelColor=111111"/>
 </a>
 
 <a href="https://www.linkedin.com/in/brindha-d-1289b13b4">
-<img src="https://img.shields.io/badge/LinkedIn-FFD700?style=for-the-badge&logo=linkedin&logoColor=black"/>
+<img src="https://img.shields.io/badge/LINKEDIN-FFD700?style=for-the-badge&logo=linkedin&logoColor=black&labelColor=111111"/>
 </a>
 
 <a href="https://leetcode.com/u/VDER5kHWcH">
-<img src="https://img.shields.io/badge/LeetCode-FFD700?style=for-the-badge&logo=leetcode&logoColor=black"/>
+<img src="https://img.shields.io/badge/LEETCODE-FFD700?style=for-the-badge&logo=leetcode&logoColor=black&labelColor=111111"/>
 </a>
 
 <a href="mailto:brindhabtech522@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-FFD700?style=for-the-badge&logo=gmail&logoColor=black"/>
+<img src="https://img.shields.io/badge/EMAIL-FFD700?style=for-the-badge&logo=gmail&logoColor=black&labelColor=111111"/>
 </a>
 
-<br/><br/>
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,50:B8860B,100:FFD700&height=120&section=footer"/>
+---
 
-<h3>✨ Code. Create. Innovate. ✨</h3>
+<div align="center">
 
-<p>Thanks for visiting my GitHub profile!</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:111111,50:B8860B,100:FFD700&height=140&section=footer"/>
+
+### ✨ DREAM BIG • CODE BIGGER • BUILD BETTER ✨
+
+**Thanks for visiting my GitHub profile!**
 
 </div>
