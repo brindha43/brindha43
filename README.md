@@ -6,7 +6,10 @@
 
 <div align="center">
 
-<img src="./assets/gold-banner.png" width="100%" alt="Brindha D Gold 3D Developer Banner"/>
+<p align="center">
+  <img src="./gold-banner.png" width="100%" alt="Brindha D Gold 3D Developer Banner"/>
+</p>
+
 
 <br/>
 
